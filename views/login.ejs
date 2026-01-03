@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Expense Tracker 💸</title>
+
+    <style>
+        :root {
+            --primary: #0984e3;
+            --accent: #00b894;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://www.shutterstock.com/image-photo/personal-expenses-concept-financial-analysis-260nw-790190908.jpg') !important;
+            background-size: cover !important;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+
+        .card {
+            width: 100%;
+            max-width: 380px;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+            padding: 42px 36px 36px;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--text-dark);
+            margin-bottom: 28px;
+            font-size: 1.8rem;
+        }
+
+        /* ---------- FORM ---------- */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        input {
+            padding: 12px 14px;
+            border: 1px solid #dcdde1;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.25s ease;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(9, 132, 227, 0.15);
+        }
+
+        .password-wrapper {
+            position: relative;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            font-size: 1.1rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+
+        button[type="submit"] {
+            background: var(--accent);
+            color: var(--white);
+            border: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button[type="submit"]:hover {
+            background: #019875;
+        }
+
+        /* ---------- LINK ---------- */
+        .link {
+            margin-top: 18px;
+            font-size: 0.95rem;
+        }
+
+        .link a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>Welcome Back</h2>
+
+        <form method="POST" action="/login">
+            <input type="text" name="username" placeholder="Username" required autocomplete="username" />
+
+            <div class="password-wrapper">
+                <input type="password" name="password" id="password" placeholder="Password" required
+                    autocomplete="current-password" />
+                <button type="button" class="toggle-password" aria-label="Toggle password visibility"
+                    onclick="togglePassword()"></button>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <div class="link">
+            Don't have an account?
+            <a href="/register">Register</a>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

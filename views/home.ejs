@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome to Expense Tracker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('https://www.shutterstock.com/image-photo/personal-expenses-concept-financial-analysis-260nw-790190908.jpg')!important ;
+      background-size: cover!important ;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      color: #2d3436;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    p.quote {
+      font-style: italic;
+      font-size: 1.3rem;
+      margin-bottom: 40px;
+      color: #fcfefe;
+      max-width: 500px;
+      font-weight: 500;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+      background-color: #0984e3;
+      color: white;
+      transition: background-color 0.3s ease;
+    }
+
+    .buttons a:hover {
+      background-color: #075da1;
+    }
+
+    .register-btn {
+      background-color: #00b894;
+    }
+
+    .register-btn:hover {
+      background-color: #019875;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Expense Tracker 💸</h1>
+  <p class="quote">"Track your pennies, and your future will take care of itself."</p>
+
+  <div class="buttons">
+    <a href="/login">Login</a>
+    <a href="/register" class="register-btn">Register</a>
+  </div>
+</body>
+</html>
